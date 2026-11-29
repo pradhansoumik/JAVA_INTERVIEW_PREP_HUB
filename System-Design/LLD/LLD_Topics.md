@@ -80,21 +80,43 @@
 
 ---
 
-- Multithreading & Concurrency
+- Multithreading & Concurrency [Overall - Multithreading Chapter - Core Java]
+  
   - Multithreading & Concurrency
     - Program, Process, and Thread
     - Cores in CPU
     - Context Switching
     - Multithreading
-    - Concurrency vs Parallelism
-    - Process vs Thread
-    - Shared Memory vs Isolated Memory
-    - Fault Tolerance
-    - Isolation
+      - Concurrency vs Parallelism
+      - Process vs Thread
+      - Shared Memory vs Isolated Memory
+      - Fault Tolerance & Isolation
 
   - Creating and Managing Threads
+    - Implementing Multithreading - Different ways
+      - Extending Thread Class, Runnable Interface, Callable Interface.
+      - Runnable (direct, lambda)
+      - Callable (Future, FutureTask)
+    - Thread Life Cycle
+      
   - Thread Pools & Executors
+    - Executor Framework
+    - Thread Starvation & Fairness
+    - Thread Pooling
+      - Fixed Thread Pool
+      - Cached Thread Pool
+      - Scheduled Thread Pool
+
   - Thread Safety and Synchronization
+    - Thread Safety
+    - Race Condition
+    - Synchronization
+      - Synchronized Block
+      - Synchronized Method
+    - Monitor Lock
+    - Volatile Keyword
+    - Atomic Variables
+
   - Locks & Synchronization Mechanisms
   - Deadlocks and Prevention techniques
   - Producer-Consumer Problem
