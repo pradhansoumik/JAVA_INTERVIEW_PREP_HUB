@@ -118,7 +118,18 @@
     - Atomic Variables
 
   - Locks & Synchronization Mechanisms
+    - Locks & Mutex
+    - Reentrant Locks
+      - Cooperative Lock Expiry
+      - tryLock() with Timeout
+    - ReadWrite Locks
+    - Semaphores
+
   - Deadlocks and Prevention techniques
+    - Deadlock
+    - Dining Philosophers Problem
+    - Deadlock Prevention Techniques
+    - Deadlock Handling Strategies
   - Producer-Consumer Problem
 
 ---

@@ -12,13 +12,13 @@
 
 ### System Design (HLD & LLD)
 
-#### HLD (High-Level Design)
+* #### HLD (High-Level Design)
 
-- [High Level Design](././System-Design/HLD/HLD_Topics.md)
+  - [High Level Design](././System-Design/HLD/HLD_Topics.md)
 
-#### LLD (Low-Level Design)
+* #### LLD (Low-Level Design)
 
-- [Low Level Design](././System-Design/LLD/LLD_Topics.md)
+  - [Low Level Design](././System-Design/LLD/LLD_Topics.md)
 
 ---
 
