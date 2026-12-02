@@ -144,6 +144,16 @@
 ---
 
 - Exceptions & Error Handling
+  - Exception Handling in Java
+    - Types of Exceptions (Checked, Unchecked & Custom Exceptions)
+    - Approaches to Handle Errors (Fail Fast & Fail Safe)
+    
+  - Building Resilient Systems
+    - Robust System vs. Brittle System
+    - Graceful Degradation Strategies
+    - Retry Mechanisms (Possibility of DDoS due to Retry Mechanisms)
+    - Circuit Breaker Pattern
+    - Failover & Timeout Strategies
 
 ---
 
@@ -155,3 +165,6 @@
 ---
 
 - Common LLD Problems - Case Studies
+  - Parking Lot System Design
+  - Logging System Design
+  - Pub/Sub System Design etc.
