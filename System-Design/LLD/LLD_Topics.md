@@ -159,8 +159,22 @@
 
 - Best Practices in LLD
   - All About APIs
+    - API Design, Versioning, and Security
+    - Advanced REST Principles
   - Database Design & Integration
+    - ER Model
+    - How to Design Tables from Requirements
+    - DAO, Repository
   - How to Approach LLD Interview
+    - Clarify Requirements
+    - Identify Core Entities
+    - Visualize Interaction Flow
+    - Define Class Structures and Relationships
+    - Define Core Use Cases and Methods
+    - Apply Design Patterns
+    - Handle Edge Cases
+    - Class Diagram and Package Structure
+    - Discuss Future Add-ons
 
 ---
 
