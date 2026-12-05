@@ -11,3 +11,4 @@
 - Serialization and Deserialization
 - Java Reflection API
 - Java Annotations
+- New Features in Java v 11, 17, 21, 25
